@@ -1,0 +1,10 @@
+{
+  "name": "Vevnit Growth Intelligence",
+  "short_name": "Vevnit Signal",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f3efe0",
+  "theme_color": "#f3efe0",
+  "description": "Evidence-led monitoring for SEO, AI discovery, B2B SaaS content and organic growth.",
+  "icons": []
+}
