@@ -11,7 +11,7 @@ concurrency:
   group: vevnit-growth-refresh
   cancel-in-progress: false
 jobs:
-  refresh-and-deploy:
+  refresh:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -41,6 +41,13 @@ jobs:
         uses: actions/upload-pages-artifact@v3
         with:
           path: .
+  deploy:
+    needs: refresh
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - name: Deploy refreshed dashboard
         id: deployment
         uses: actions/deploy-pages@v4
