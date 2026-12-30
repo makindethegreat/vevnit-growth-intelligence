@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "name": "Google Search Central",
+      "url": "https://developers.google.com/search/blog/feeds/posts/default",
+      "tier": "Tier 1 — Primary",
+      "category": "SEO",
+      "method": "RSS / Atom"
+    },
+    {
+      "name": "Bing Webmaster Blog",
+      "url": "https://blogs.bing.com/webmaster/rss",
+      "tier": "Tier 1 — Primary",
+      "category": "SEO / AI discovery",
+      "method": "RSS / Atom"
+    },
+    {
+      "name": "OpenAI News",
+      "url": "https://openai.com/news/rss.xml",
+      "tier": "Tier 1 — Primary",
+      "category": "AI discovery",
+      "method": "RSS / Atom"
+    },
+    {
+      "name": "Anthropic News",
+      "url": "https://www.anthropic.com/news/rss.xml",
+      "tier": "Tier 1 — Primary",
+      "category": "AI discovery",
+      "method": "RSS / Atom"
+    },
+    {
+      "name": "Search Engine Roundtable",
+      "url": "https://www.seroundtable.com/index.xml",
+      "tier": "Tier 2 — Specialist",
+      "category": "SEO",
+      "method": "RSS / Atom"
+    },
+    {
+      "name": "Search Engine Land",
+      "url": "https://searchengineland.com/feed",
+      "tier": "Tier 2 — Specialist",
+      "category": "SEO / Search",
+      "method": "RSS / Atom"
+    },
+    {
+      "name": "Search Engine Journal",
+      "url": "https://www.searchenginejournal.com/feed/",
+      "tier": "Tier 2 — Specialist",
+      "category": "SEO / Search",
+      "method": "RSS / Atom"
+    },
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/feed/",
+      "tier": "Tier 2 — News",
+      "category": "Technology / SaaS",
+      "method": "RSS / Atom"
+    },
+    {
+      "name": "Content Marketing Institute",
+      "url": "https://contentmarketinginstitute.com/feed/",
+      "tier": "Tier 2 — Specialist",
+      "category": "Content marketing",
+      "method": "RSS / Atom"
+    },
+    {
+      "name": "MarTech",
+      "url": "https://martech.org/feed/",
+      "tier": "Tier 2 — Specialist",
+      "category": "Marketing technology",
+      "method": "RSS / Atom"
+    },
+    {
+      "name": "Ahrefs Blog",
+      "url": "https://ahrefs.com/blog/feed/",
+      "tier": "Tier 1 — Research / Company",
+      "category": "SEO / Research",
+      "method": "RSS / Atom"
+    },
+    {
+      "name": "Semrush Blog",
+      "url": "https://www.semrush.com/blog/feed/",
+      "tier": "Tier 1 — Research / Company",
+      "category": "SEO / Research",
+      "method": "RSS / Atom"
+    },
+    {
+      "name": "Cloudflare Blog",
+      "url": "https://blog.cloudflare.com/rss/",
+      "tier": "Tier 1 — Company",
+      "category": "Web infrastructure / AI",
+      "method": "RSS / Atom"
+    },
+    {
+      "name": "Clay Blog",
+      "url": "https://www.clay.com/blog/rss.xml",
+      "tier": "Tier 1 — Company",
+      "category": "GTM engineering",
+      "method": "RSS / Atom"
+    },
+    {
+      "name": "HubSpot Blog",
+      "url": "https://blog.hubspot.com/marketing/rss.xml",
+      "tier": "Tier 1 — Company",
+      "category": "B2B marketing",
+      "method": "RSS / Atom"
+    },
+    {
+      "name": "SparkToro",
+      "url": "https://sparktoro.com/blog/feed/",
+      "tier": "Tier 3 — Research",
+      "category": "Audience / Search research",
+      "method": "RSS / Atom"
+    }
+  ]
+}
