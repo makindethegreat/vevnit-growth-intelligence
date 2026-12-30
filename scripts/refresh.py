@@ -148,8 +148,8 @@ def main():
     status["extraction_notes"] = "Article extraction is best-effort; some publishers block automated access or expose only partial content."
     status["extraction_error_samples"] = extraction_errors[:8]
     STORIES.parent.mkdir(parents=True, exist_ok=True)
-    STORIES.write_text(json.dumps(archive, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
-    STATUS.write_text(json.dumps(status, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+    STORIES.write_text(json.dumps(archive, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    STATUS.write_text(json.dumps(status, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(status, ensure_ascii=False, indent=2))
     if not status["sources_checked"]:
         raise SystemExit("No sources were successfully checked; inspect source errors.")
