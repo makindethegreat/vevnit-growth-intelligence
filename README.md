@@ -24,3 +24,5 @@ Run a refresh manually from **Actions → Refresh Vevnit Growth Intelligence →
 Run `python -m http.server 8000` in the repository root and open `http://localhost:8000`.
 
 Deployment check: GitHub Pages is configured to build from the repository's GitHub Actions workflow.
+
+Pages deployment workflow now separates artifact creation from deployment.
